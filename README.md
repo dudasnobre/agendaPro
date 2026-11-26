@@ -1,125 +1,117 @@
-AgendaPro
-Identificação do Aluno
-Número: 33
-Nome completo: Maria Eduarda Santos Nobre
-Sobre o Projeto
+📅 AgendaPro
 
-O AgendaPro é um sistema web de gerenciamento de agendamentos, desenvolvido com o objetivo de facilitar a organização, o controle e o gerenciamento de compromissos e horários.
+<p align="center">
+**Sistema de Gerenciamento de Agendamentos**
 
-A plataforma busca oferecer uma experiência simples, intuitiva e eficiente, permitindo otimizar a administração de agendamentos e melhorar a organização das atividades.
+Organização, praticidade e eficiência para administrar seus compromissos.
 
-Funcionalidades do Sistema
+</p>
 
-O AgendaPro foi desenvolvido utilizando tecnologias modernas de desenvolvimento web e os recursos do framework Laravel.
+👩‍🎓 Identificação do Aluno
+Informação	Dados
+Número	33
+Nome completo	Maria Eduarda Santos Nobre
+Projeto	AgendaPro
+📌 Sobre o Projeto
 
-Entre suas funcionalidades e características estão:
+O AgendaPro é um sistema web de gerenciamento de agendamentos, desenvolvido com o objetivo de facilitar a organização, o controle e a administração de compromissos e horários.
 
-Gerenciamento e organização de agendamentos.
-Organização de horários e compromissos.
-Interface intuitiva e de fácil utilização.
-Armazenamento e gerenciamento de informações em banco de dados.
-Estrutura organizada para facilitar a manutenção do sistema.
-Possibilidade de expansão e implementação de novas funcionalidades.
-Tecnologias Utilizadas
+A plataforma busca proporcionar uma experiência simples e intuitiva, tornando o gerenciamento de agendamentos mais prático e eficiente.
 
-O projeto utiliza as seguintes tecnologias:
+⚙️ Funcionalidades
 
-PHP: linguagem principal de desenvolvimento.
-Laravel: framework utilizado na construção da aplicação.
-MySQL: sistema de gerenciamento de banco de dados.
-JavaScript: recursos de interatividade.
-HTML5: estrutura das páginas.
-CSS3: estilização da interface.
-Tailwind CSS: framework de estilização.
-Vite: ferramenta de compilação e desenvolvimento dos recursos front-end.
-Instalação e Configuração
+O sistema foi desenvolvido para oferecer recursos de organização e gerenciamento de agendamentos, incluindo:
 
-Para executar o AgendaPro em seu ambiente local, siga os passos abaixo.
+Gerenciamento de agendamentos;
+Organização de horários e compromissos;
+Interface intuitiva e de fácil utilização;
+Armazenamento de informações em banco de dados;
+Estrutura organizada e preparada para futuras melhorias.
+💻 Tecnologias Utilizadas
 
-1. Clone o repositório
+As principais tecnologias utilizadas no desenvolvimento são:
+
+Tecnologia	Finalidade
+PHP	Linguagem de programação
+Laravel	Framework back-end
+MySQL	Banco de dados
+HTML5	Estrutura das páginas
+CSS3	Estilização
+JavaScript	Interatividade
+Tailwind CSS	Estilização da interface
+Vite	Compilação de recursos front-end
+🚀 Como Executar o Projeto
+
+Siga as instruções abaixo para executar o AgendaPro em seu ambiente local.
+
+1. Clonar o repositório
 bash
 git clone https://github.com/dudasnobre/Cognitio26.git
 
-2. Entre na pasta do projeto
+2. Acessar a pasta do projeto
 bash
 cd Cognitio26
 
-3. Instale as dependências do PHP
+3. Instalar as dependências do PHP
 bash
 composer install
 
-4. Instale as dependências do JavaScript
+4. Instalar as dependências do JavaScript
 bash
 npm install
 
-5. Configure o arquivo de ambiente
+5. Configurar o ambiente
 
-Crie uma cópia do arquivo de exemplo:
+Crie o arquivo .env a partir do arquivo de exemplo:
 
 bash
 cp .env.example .env
 
 
-Configure as informações de conexão com o banco de dados no arquivo .env.
+Configure as credenciais do banco de dados no arquivo .env.
 
-6. Gere a chave da aplicação
+6. Gerar a chave da aplicação
 bash
 php artisan key:generate
 
-7. Execute as migrations
+7. Executar as migrations
 bash
 php artisan migrate
 
-8. Inicie o servidor Laravel
+8. Iniciar o servidor Laravel
 bash
 php artisan serve
 
-9. Inicie o Vite
+9. Iniciar o Vite
 
 Em outro terminal, execute:
 
 bash
 npm run dev
 
+🌐 Acessar a aplicação
 
-A aplicação estará disponível no endereço:
+Após iniciar os servidores, acesse:
 
 http://127.0.0.1:8000
 
-Sobre o Laravel
-
-O Laravel é um framework para aplicações web que possui uma sintaxe expressiva e elegante. Seu objetivo é tornar o desenvolvimento uma experiência agradável e produtiva, simplificando tarefas comuns em projetos web.
-
-Entre seus principais recursos estão:
-
-Sistema de rotas simples e rápido.
-Injeção de dependências.
-Gerenciamento de sessões e cache.
-ORM Eloquent para interação com bancos de dados.
-Migrations para controle da estrutura do banco de dados.
-Processamento de tarefas em segundo plano.
-Sistema de eventos e notificações.
-Aprendendo Laravel
-
-Para conhecer mais sobre o framework utilizado no desenvolvimento do AgendaPro, consulte os seguintes materiais:
-
+📚 Referências
 Documentação oficial do Laravel
 Laracasts
 Laravel Learn
-Desenvolvimento e Melhorias
+🔒 Segurança
 
-O AgendaPro é um projeto desenvolvido com foco na organização e praticidade do gerenciamento de agendamentos.
+As informações sensíveis da aplicação, como senhas e credenciais de acesso, devem ser mantidas protegidas e fora do repositório público.
 
-O sistema pode receber melhorias contínuas, novas funcionalidades e aprimoramentos em sua interface e experiência de utilização.
-
-Segurança
-
-A segurança é um aspecto importante no desenvolvimento de aplicações web. Recomenda-se manter as dependências atualizadas e proteger informações sensíveis, como senhas e credenciais de acesso.
-
-Licença
+📄 Licença
 
 O framework Laravel é um software de código aberto distribuído sob a licença MIT.
 
-AgendaPro — Organização e praticidade para seus agendamentos.
+<p align="center">
+**📅 AgendaPro**
 
-Desenvolvido por Maria Eduarda Santos Nobre — Nº 33.
+Desenvolvido por Maria Eduarda Santos Nobre — Nº 33
+
+Organização e praticidade para seus agendamentos.
+
+</p>
