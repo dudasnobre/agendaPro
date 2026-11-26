@@ -1,59 +1,125 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+AgendaPro
+Identificação do Aluno
+Número: 33
+Nome completo: Maria Eduarda Santos Nobre
+Sobre o Projeto
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+O AgendaPro é um sistema web de gerenciamento de agendamentos, desenvolvido com o objetivo de facilitar a organização, o controle e o gerenciamento de compromissos e horários.
 
-## About Laravel
+A plataforma busca oferecer uma experiência simples, intuitiva e eficiente, permitindo otimizar a administração de agendamentos e melhorar a organização das atividades.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Funcionalidades do Sistema
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+O AgendaPro foi desenvolvido utilizando tecnologias modernas de desenvolvimento web e os recursos do framework Laravel.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Entre suas funcionalidades e características estão:
 
-## Learning Laravel
+Gerenciamento e organização de agendamentos.
+Organização de horários e compromissos.
+Interface intuitiva e de fácil utilização.
+Armazenamento e gerenciamento de informações em banco de dados.
+Estrutura organizada para facilitar a manutenção do sistema.
+Possibilidade de expansão e implementação de novas funcionalidades.
+Tecnologias Utilizadas
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+O projeto utiliza as seguintes tecnologias:
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+PHP: linguagem principal de desenvolvimento.
+Laravel: framework utilizado na construção da aplicação.
+MySQL: sistema de gerenciamento de banco de dados.
+JavaScript: recursos de interatividade.
+HTML5: estrutura das páginas.
+CSS3: estilização da interface.
+Tailwind CSS: framework de estilização.
+Vite: ferramenta de compilação e desenvolvimento dos recursos front-end.
+Instalação e Configuração
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Para executar o AgendaPro em seu ambiente local, siga os passos abaixo.
 
-## Agentic Development
+1. Clone o repositório
+bash
+git clone https://github.com/dudasnobre/Cognitio26.git
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+2. Entre na pasta do projeto
+bash
+cd Cognitio26
 
-```bash
-composer require laravel/boost --dev
+3. Instale as dependências do PHP
+bash
+composer install
 
-php artisan boost:install
-```
+4. Instale as dependências do JavaScript
+bash
+npm install
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+5. Configure o arquivo de ambiente
 
-## Contributing
+Crie uma cópia do arquivo de exemplo:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+bash
+cp .env.example .env
 
-## Code of Conduct
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Configure as informações de conexão com o banco de dados no arquivo .env.
 
-## Security Vulnerabilities
+6. Gere a chave da aplicação
+bash
+php artisan key:generate
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+7. Execute as migrations
+bash
+php artisan migrate
 
-## License
+8. Inicie o servidor Laravel
+bash
+php artisan serve
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-# agendaPro
+9. Inicie o Vite
+
+Em outro terminal, execute:
+
+bash
+npm run dev
+
+
+A aplicação estará disponível no endereço:
+
+http://127.0.0.1:8000
+
+Sobre o Laravel
+
+O Laravel é um framework para aplicações web que possui uma sintaxe expressiva e elegante. Seu objetivo é tornar o desenvolvimento uma experiência agradável e produtiva, simplificando tarefas comuns em projetos web.
+
+Entre seus principais recursos estão:
+
+Sistema de rotas simples e rápido.
+Injeção de dependências.
+Gerenciamento de sessões e cache.
+ORM Eloquent para interação com bancos de dados.
+Migrations para controle da estrutura do banco de dados.
+Processamento de tarefas em segundo plano.
+Sistema de eventos e notificações.
+Aprendendo Laravel
+
+Para conhecer mais sobre o framework utilizado no desenvolvimento do AgendaPro, consulte os seguintes materiais:
+
+Documentação oficial do Laravel
+Laracasts
+Laravel Learn
+Desenvolvimento e Melhorias
+
+O AgendaPro é um projeto desenvolvido com foco na organização e praticidade do gerenciamento de agendamentos.
+
+O sistema pode receber melhorias contínuas, novas funcionalidades e aprimoramentos em sua interface e experiência de utilização.
+
+Segurança
+
+A segurança é um aspecto importante no desenvolvimento de aplicações web. Recomenda-se manter as dependências atualizadas e proteger informações sensíveis, como senhas e credenciais de acesso.
+
+Licença
+
+O framework Laravel é um software de código aberto distribuído sob a licença MIT.
+
+AgendaPro — Organização e praticidade para seus agendamentos.
+
+Desenvolvido por Maria Eduarda Santos Nobre — Nº 33.
